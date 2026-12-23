@@ -1,0 +1,21 @@
+# Instagram profiles scraper demo list — 15 public profiles
+# One username per line. @handles, profile URLs, comments and blank lines are OK.
+
+# Space, science & media
+nasa
+natgeo
+bbcearth
+discovery
+nytimes
+ted
+
+# Brands & commerce
+adidas
+strava
+airbnb
+nike
+redbull
+gymshark
+duolingo
+netflix
+instagram
